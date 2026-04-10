@@ -1,0 +1,2 @@
+# JENNA - Scroll Triggers Animation BY BENGUETA 
+A [project](https://livecodes.io/?x=https://github.com/bengueta/jenna-scroll-triggers-animation-by-bengueta-/tree/gh-pages/src) created by [BenGueta ](https://github.com/bengueta) on [LiveCodes](https://livecodes.io).
